@@ -5732,5 +5732,49 @@
     "lat": 34.106225,
     "lon": -118.287708,
     "geo": "exact"
+  },
+  {
+    "bar": "Bitter & Twisted",
+    "city": "Phoenix",
+    "country": "USA",
+    "grade": "NP",
+    "draft": true,
+    "ig": "",
+    "lat": 33.4470155,
+    "lon": -112.0739926,
+    "geo": "exact"
+  },
+  {
+    "bar": "Rough Rider",
+    "city": "Phoenix",
+    "country": "USA",
+    "grade": "NP",
+    "draft": true,
+    "ig": "",
+    "lat": 33.4589222,
+    "lon": -112.0734652,
+    "geo": "exact"
+  },
+  {
+    "bar": "Killer Whale Sex Club",
+    "city": "Phoenix",
+    "country": "USA",
+    "grade": "NP",
+    "draft": true,
+    "ig": "",
+    "lat": 33.4584771,
+    "lon": -112.0665643,
+    "geo": "exact"
+  },
+  {
+    "bar": "Legends Never Die",
+    "city": "Phoenix",
+    "country": "USA",
+    "grade": "NP",
+    "draft": true,
+    "ig": "",
+    "lat": 33.458934,
+    "lon": -112.0672452,
+    "geo": "exact"
   }
 ]
